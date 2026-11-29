@@ -1,1 +1,1 @@
-{"version":"1.1.75","build":2089,"sha256":"6acbeb2e5a0d8a76fd120d1cbe9ec9e46f5265f898ebb1cabfc78a104eeb27f8","notas":"El panel de la tablet busca actualizaciones solo y tiene botón en sus ajustes. Arreglos de la revisión completa: el panel ya no se sale de la pantalla en el móvil y los nombres largos se recortan."}
+{"version":"1.1.76","build":2090,"sha256":"2b371fdea57cc73b4e3f46b04b376f9a12d0b55701c5effa85bfa88045f2f98a","notas":"El SOS y las llegadas llegan al momento al panel de la tablet. Revisión de seguridad y limpieza de datos antiguos."}
