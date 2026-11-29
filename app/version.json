@@ -1,1 +1,1 @@
-{"version":"1.1.74","build":2088,"sha256":"272c8bca12bbba91fb20d371489e30e612660998f316379732a20d254f4e7173","notas":"Walkie: arreglado contestar justo después de que te hablen y los walkies con la app cerrada"}
+{"version":"1.1.75","build":2089,"sha256":"6acbeb2e5a0d8a76fd120d1cbe9ec9e46f5265f898ebb1cabfc78a104eeb27f8","notas":"El panel de la tablet busca actualizaciones solo y tiene botón en sus ajustes. Arreglos de la revisión completa: el panel ya no se sale de la pantalla en el móvil y los nombres largos se recortan."}
