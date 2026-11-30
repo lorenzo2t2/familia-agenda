@@ -13857,14 +13857,13 @@ bDo:function bDo(a,b){this.a=a
 this.b=b},
 bDp:function bDp(a,b){this.a=a
 this.b=b},
-Xb:function Xb(a,b,c,d,e,f,g){var _=this
+Xb:function Xb(a,b,c,d,e,f){var _=this
 _.c=a
 _.d=b
 _.e=c
 _.f=d
 _.r=e
-_.w=f
-_.a=g},
+_.a=f},
 Uh:function Uh(a,b){this.c=a
 this.a=b},
 b11:function b11(a,b,c,d){var _=this
@@ -78623,8 +78622,8 @@ $S:1090}
 A.bL3.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g=null,f=this.a,e=b.b,d=f.aIC(e==null?B.o8:e),c=d.h(0,f.w)
 if(c==null)c=B.o8
-e=A.aa(2020,1,1,0,0,0,0)
-s=A.aa(2100,1,1,0,0,0,0)
+e=A.aa(A.X(new A.ab(Date.now(),0,!1))-5,1,1,0,0,0,0)
+s=A.aa(A.X(new A.ab(Date.now(),0,!1))+15,1,1,0,0,0,0)
 r=f.r
 q=f.f
 p=f.a.r.d?B.agu:B.agv
@@ -92677,10 +92676,10 @@ f.push(A.M6(d,d,e?d:new A.bDi(c,a),d,B.fiG,i,p))}if(r)f.push(A.c2(!1,d,d,d,!0,d,
 if(r)f.push(A.c2(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bDk(c,a),!1,d,d,d,d,d,d,d,B.fh5,d,B.dR,d))
 f.push(A.c2(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bDl(c,a),!1,d,d,d,d,d,B.fhH,d,B.ahu,d,B.dR,d))
 f.push(A.c2(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bDm(c,a),!1,d,d,d,d,d,d,d,B.fha,d,B.dR,d))
-p=A.t("Versi\xf3n 1.1.81",d,d,d,d,d,d,d,d)
+p=A.t("Versi\xf3n 1.1.82",d,d,d,d,d,d,d,d)
 p=A.c([A.c2(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,d,!1,d,d,d,d,d,A.t("La web se actualiza sola",d,d,d,d,d,d,d,d),d,p,d,d,d),A.c2(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bDo(c,a),!1,d,d,d,d,d,B.fgq,d,B.ffJ,d,B.dR,d)],n)
 if(r)p.push(A.c2(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bDp(c,a),!1,d,d,d,d,d,B.fgb,d,B.ffz,d,B.dR,d))
-return A.dh(A.c([new A.auO(b,s,c.w,r,new A.bDq(c,a),d),q,new A.Xb("Interfaz",o.d,B.eim,B.PQ,m,!0,d),new A.Xb("Aspecto","Modo, tema, colores, letra, forma, iconos y fondo",B.UZ,B.my,j,!1,d),new A.Xb("Notificaciones","Qu\xe9 avisos recibes y cu\xe1ndo",B.UY,B.mx,h,!1,d),new A.Xb("Calendario","Inicio de la semana y calendario del m\xf3vil",B.rU,B.ep,g,!1,d),new A.Xb("Cuenta y seguridad","PIN de padres, recuperaci\xf3n y salir",B.eiJ,B.e7,f,!1,d),new A.Xb("Datos y copias","Versi\xf3n, exportar y copia de seguridad",B.eiC,B.nQ,p,!1,d)],n),d,B.Rw,d,B.V,!1)},
+return A.dh(A.c([new A.auO(b,s,c.w,r,new A.bDq(c,a),d),q,new A.Xb("Interfaz",o.d,B.eim,B.PQ,m,d),new A.Xb("Aspecto","Modo, tema, colores, letra, forma, iconos y fondo",B.UZ,B.my,j,d),new A.Xb("Notificaciones","Qu\xe9 avisos recibes y cu\xe1ndo",B.UY,B.mx,h,d),new A.Xb("Calendario","Inicio de la semana y calendario del m\xf3vil",B.rU,B.ep,g,d),new A.Xb("Cuenta y seguridad","PIN de padres, recuperaci\xf3n y salir",B.eiJ,B.e7,f,d),new A.Xb("Datos y copias","Versi\xf3n, exportar y copia de seguridad",B.eiC,B.nQ,p,d)],n),d,B.Rw,d,B.V,!1)},
 $S:255}
 A.bDq.prototype={
 $0(){return this.a.Iq(this.b)},
@@ -92780,7 +92779,7 @@ return s.H1(this.b,new A.ai_(r).gbdP())},
 $S:2}
 A.Xb.prototype={
 v(a){var s=this,r=null,q=A.B(a).a4y(B.T),p=s.c,o=A.cA4(s.e,s.f),n=A.t(p,r,r,r,r,A.B(a).ok.w,r,r,r),m=A.t(s.d,1,B.aj,r,r,r,r,r,r)
-return A.dG(new A.M7(q,A.a29(s.r,B.rD,r,r,B.P,r,s.w,new A.Ze("ajustes-"+p,t.aM),o,r,m,n),r),B.bf,r,r,r)}}
+return A.dG(new A.M7(q,A.a29(s.r,B.rD,r,r,B.P,r,!1,new A.Ze("ajustes-"+p,t.aM),o,r,m,n),r),B.bf,r,r,r)}}
 A.Uh.prototype={
 v(a){var s=null
 return new A.P(B.aC2,A.t(this.c,s,s,s,s,A.B(a).ok.as,s,s,s),s)}}
