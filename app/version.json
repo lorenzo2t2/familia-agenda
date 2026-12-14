@@ -1,1 +1,1 @@
-{"version":"1.1.83","build":2097,"sha256":"13c7ceae7de42778756bef63333dd888113949ff2ae614cea143325f2d57dd8f","notas":"Arreglada la app web, que no arrancaba."}
+{"version":"1.1.84","build":2098,"sha256":"f038e659013a719ca266df6d50320672760b5e63d91a6d648aea781937d52dde","notas":"Inicio con todas las citas de hoy y los turnos en todas las interfaces; Agenda de siempre en 2 semanas (esta y la siguiente)"}
