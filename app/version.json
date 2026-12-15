@@ -1,1 +1,1 @@
-{"version":"1.1.90","build":2104,"sha256":"5caaa3c66af4f819e00089ada9a51fbb48718c6cd0bde0a672a7a19b44881e3e","notas":"Inicio igual en todas las interfaces y temas: Siguiente, accesos, pagas, clases, turnos, Hoy, tareas pendientes y compra, Próximos 3 días con tareas y Más adelante."}
+{"version":"1.1.91","build":2105,"sha256":"a16868221f8810f367ab398182730b3e168d73cc0fb29fc2e418fac06d32f8e3","notas":"El widget enseña lo mismo que Inicio: Siguiente, pagas, clases y turnos de hoy, citas de hoy, tareas pendientes, próximos 3 días y más adelante."}
