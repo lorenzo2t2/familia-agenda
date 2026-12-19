@@ -1,1 +1,1 @@
-{"version":"1.1.94","build":2108,"sha256":"859290cd868942f22fa5f480dfb4d70b32e36fd0c06d1ce5cd2a543ee7144b7d","notas":"Avisos de llegada y salida más fiables: si el móvil ve que entras o sales de una zona, avisa al momento sin esperar a Android"}
+{"version":"1.1.95","build":2109,"sha256":"b1600765d246d3aa31a6157b144208524d63a37a0199f6e62d687ddfe02e7077","notas":"Avisa también cuando alguien solo pasa por una zona, aunque esté dentro unos segundos"}
