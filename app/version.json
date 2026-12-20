@@ -1,1 +1,1 @@
-{"version":"1.1.99","build":2113,"sha256":"c4a032e86c3ccfa2cee0ac6dee774ca5a9f89a6472232475d90c8aa5985e3a39","notas":"La app web enseña siempre los avisos, también con la web abierta"}
+{"version":"1.1.100","build":2114,"sha256":"4356b00b93df4ad20176eea51f3312e733d05e5be6e323902513d25fd40b0137","notas":"Los avisos de la app llevan el logo a color de Agenda, y el de compartir ubicación ya no sale con una hoja"}
