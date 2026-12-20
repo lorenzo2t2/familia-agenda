@@ -93635,7 +93635,7 @@ f.push(A.LH(d,d,e?d:new A.bEA(c,a),d,B.fjD,i,p))}if(r)f.push(A.c0(!1,d,d,d,!0,d,
 if(r)f.push(A.c0(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bEC(c,a),!1,d,d,d,d,d,d,d,B.fi0,d,B.du,d))
 f.push(A.c0(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bED(c,a),!1,d,d,d,d,d,B.fiC,d,B.aia,d,B.du,d))
 f.push(A.c0(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bEE(c,a),!1,d,d,d,d,d,d,d,B.fi5,d,B.du,d))
-p=A.t("Versi\xf3n 1.1.98",d,d,d,d,d,d,d,d)
+p=A.t("Versi\xf3n 1.1.99",d,d,d,d,d,d,d,d)
 p=A.c([A.c0(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,d,!1,d,d,d,d,d,A.t("La web se actualiza sola",d,d,d,d,d,d,d,d),d,p,d,d,d),A.c0(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bEG(c,a),!1,d,d,d,d,d,B.fjc,d,B.ai2,d,B.du,d),A.c0(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bEH(c,a),!1,d,d,d,d,d,B.fhl,d,B.fgD,d,B.du,d)],n)
 if(r)p.push(A.c0(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,d,new A.bEI(c,a),!1,d,d,d,d,d,B.fh6,d,B.fgs,d,B.du,d))
 return A.dh(A.c([new A.avd(b,s,c.w,r,new A.bEJ(c,a),d),q,new A.Up("Interfaz",o.d,B.ej6,B.Qs,m,d),B.fqx,new A.Up("Aspecto","Modo, tema, colores, letra, forma, iconos y fondo",B.VG,B.mC,j,d),new A.Up("Notificaciones","Qu\xe9 avisos recibes y cu\xe1ndo",B.VF,B.mB,h,d),new A.Up("Calendario","Inicio de la semana y calendario del m\xf3vil",B.t3,B.et,g,d),new A.Up("Cuenta y seguridad","PIN de padres, recuperaci\xf3n y salir",B.ejt,B.e9,f,d),new A.Up("Datos y copias","Versi\xf3n, exportar y copia de seguridad",B.ejm,B.mz,p,d)],n),d,B.Sb,d,B.U,!1)},
