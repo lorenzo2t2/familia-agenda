@@ -1,1 +1,1 @@
-{"version":"1.1.102","build":2116,"sha256":"3c5d93a078d03c2d838d229d86085ef7e4d94a6670ad626e33c7515c301580cf","notas":"Donde decía «servidor de casa» ahora dice «servidor privado»."}
+{"version":"1.1.103","build":2117,"sha256":"e4f929613bbe4a61fec16c1745466b09642ca405b5bc27221524da0a23e299a5","notas":"Servidor privado: se puede volver a vincular cuando el servidor cambia de aparato, sin desvincular, y se comprueba que la clave de la familia es la misma."}
