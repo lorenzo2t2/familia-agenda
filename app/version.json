@@ -1,1 +1,1 @@
-{"version":"1.1.103","build":2117,"sha256":"e4f929613bbe4a61fec16c1745466b09642ca405b5bc27221524da0a23e299a5","notas":"Servidor privado: se puede volver a vincular cuando el servidor cambia de aparato, sin desvincular, y se comprueba que la clave de la familia es la misma."}
+{"version":"1.1.104","build":2118,"sha256":"12d3f1170e0b0a33ea272e793cfdedfa1a0f358f0086cd769698a796b19121c0","notas":"La versión web va más fluida, sobre todo en el iPhone. Los textos del servidor privado dicen dónde está cada botón."}
